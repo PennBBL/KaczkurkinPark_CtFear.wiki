@@ -1,3 +1,5 @@
+Author: Antonia Kaczkurkin    |    Date: 05/30/2018     |     Replicator: Anup Sharma 
+
 ## Data preparation 
 Use the script `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/scripts_final/DataPrep_T1Bifactors.R` to preprocess the data. The script will:
 * Load all data files.
