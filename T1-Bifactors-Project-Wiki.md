@@ -82,3 +82,10 @@ Use the script `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/KaczkurkinPar
 * Run a null model in the form: `Fear = age + sex` 
 * Plot predicted fear scores vs actual fear scores.
 * Save the figure as a .jpg file in `/data/jux/BBL/projects/pncT1AcrossDisorder/TablesFigures`
+
+## JLF regions
+Use the script `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/KaczkurkinPark_CtFear/GamAnalyses_T1Bifactors_JLFct.R` to examine the JLF derived ROIs as a sensitivity analysis. This script will:
+* Load the subject level data and the necessary libraries. 
+* Run the gam model on each JLF ROI.
+* Pull and FDR correct the p-values.
+* Pull the t-values for plotting.
