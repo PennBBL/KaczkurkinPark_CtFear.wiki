@@ -15,9 +15,6 @@ Use the script [`/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/KaczkurkinPa
 * Save the subject level data in a .rds file.
 * Exclude those on psychiatric psychotropic meds and save as a separate data file for sensitivity analyses.
 
-## NMF analyses for CT data 
-Please see the [NMF wiki](https://github.com/PennBBL/pncNMF/wiki)
-
 ## GAM analyses 
 Use the script [`/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/KaczkurkinPark_CtFear/GamAnalyses_T1Bifactors_ctNMF.R`](https://github.com/PennBBL/KaczkurkinPark_CtFear/blob/master/GamAnalyses_T1Bifactors_ctNMF.R) to run the GAM analyses. The script analyzes which cortical thickness NMF networks are significantly associated with the fear dimension of the bifactor model. It will:
 * Load the subject data (n=1394). 
