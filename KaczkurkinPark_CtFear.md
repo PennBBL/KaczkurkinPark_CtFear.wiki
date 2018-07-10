@@ -50,7 +50,7 @@ The results from this script were reported in Supplemental Table 2.
 * `p_fear_fdr_round` : prints FDR-corrected p-values rounded to the thousandth.
 
 ## Demographics
-Use the script [`/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/KaczkurkinPark_CtFear/Demographics_T1Bifactors.R`](https://github.com/PennBBL/KaczkurkinPark_CtFear/blob/master/Demographics_T1Bifactors.R) to obtain the demographics for Table 1. Demographics include:
+Use the script [`/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/KaczkurkinPark_CtFear/Demographics_T1Bifactors.R`](https://github.com/PennBBL/KaczkurkinPark_CtFear/blob/master/Demographics_T1Bifactors.R) to obtain the demographics for Table 1 and Supplemental Table 1. Demographics include:
 * Mean, standard deviation, and range of age.
 * Number of males and females.
 * Number of Caucasians and non-Caucasians.
