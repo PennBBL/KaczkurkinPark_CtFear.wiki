@@ -42,7 +42,7 @@ Use the script [`/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/KaczkurkinPa
 * Pull the p-values for each psychopathology variable (mood, psychosis, externalizing, fear, overall psychopathology).
 * Generate FDR-corrected p-values.
 
-The results from this script were reported in Supplemental Table 1.
+The results from this script were reported in Supplemental Table 2.
 * `Nmf_fear_fdr` : lists the NMF components that survive FDR correction.
 * `models` : prints the model summaries for all 18 NMF networks.  
      - Under "Formula," you can check which network component is of interest for that table.  
