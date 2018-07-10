@@ -79,10 +79,10 @@ Use the script [`/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/KaczkurkinPa
 * Run a null model in the form: `Fear = age + sex` 
 * Plot predicted fear scores vs actual fear scores.
 * Save the figure as a .jpg file in `/data/jux/BBL/projects/pncT1AcrossDisorder/TablesFigures`
-* Sensitivity analyses were done to show that this is specific to the Fear factor and not to similar factors like anxious-misery. These sensitivity scripts will run the following predictive models: 
-[`Mood = age + sex + 18 NMF components`](https://github.com/PennBBL/KaczkurkinPark_CtFear/blob/master/NmfPredictsMood_T1Bifactors.R)
-[`Externalizing = age + sex + 18 NMF components`](https://github.com/PennBBL/KaczkurkinPark_CtFear/blob/master/NmfPredictsExt_T1Bifactors.R)
-[`Psychosis = age + sex + 18 NMF components`](https://github.com/PennBBL/KaczkurkinPark_CtFear/blob/master/NmfPredictsPsychosis_T1Bifactors.R)
+* Sensitivity analyses were done to show that this is specific to the Fear factor and not to similar factors like anxious-misery. These sensitivity scripts will run the following predictive models:  
+[`Mood = age + sex + 18 NMF components`](https://github.com/PennBBL/KaczkurkinPark_CtFear/blob/master/NmfPredictsMood_T1Bifactors.R)  
+[`Externalizing = age + sex + 18 NMF components`](https://github.com/PennBBL/KaczkurkinPark_CtFear/blob/master/NmfPredictsExt_T1Bifactors.R)  
+[`Psychosis = age + sex + 18 NMF components`](https://github.com/PennBBL/KaczkurkinPark_CtFear/blob/master/NmfPredictsPsychosis_T1Bifactors.R)  
 [`Overall Psychopathology = age + sex + 18 NMF components`](https://github.com/PennBBL/KaczkurkinPark_CtFear/blob/master/NmfPredictsOverall_T1Bifactors.R)
 
 ## JLF regions
