@@ -1,7 +1,7 @@
 Author: Antonia Kaczkurkin    |    Date: 05/30/2018     |     Replicator: Anup Sharma 
 
 ## Data preparation 
-Use the script `/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/KaczkurkinPark_CtFear/DataPrep_T1Bifactors.R` to preprocess the data. The script will:
+Use the script [`/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/KaczkurkinPark_CtFear/DataPrep_T1Bifactors.R`](https://github.com/PennBBL/KaczkurkinPark_CtFear/blob/master/DataPrep_T1Bifactors.R) to preprocess the data. The script will:
 * Load all data files.
 * Transform age from months to years and define age squared.
 * Recode male as 0 and female as 1 and make sex a factor.
