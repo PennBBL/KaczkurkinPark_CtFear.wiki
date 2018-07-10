@@ -6,9 +6,6 @@ Use the script [`/data/jux/BBL/projects/pncT1AcrossDisorder/scripts/KaczkurkinPa
 * Transform age from months to years and define age squared.
 * Recode male as 0 and female as 1 and make sex a factor.
 * Define a dichotomous race variable (white=1, non-white=0) and make it a factor.
-* Remove redundant variables.
-* Prep the Jacobian and Ravens (18 components) files for merging.
-* Create lobe variables.
 * Merge the data files.
 * Exclude based on healthExcludev2 and t1Exclude (and calculate how many are missing at each step).
 * Exclude those missing clinical data.
